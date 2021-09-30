@@ -10,6 +10,6 @@
 
 ## 開発日誌
 
-- 日誌
+- [日誌](https://github.com/Nagaholish/Mahjong/wiki/Blog)
 
 
